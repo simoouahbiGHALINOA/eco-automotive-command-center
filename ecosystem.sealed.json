@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-command-center",
+  "iv": "Tcqx2oGEylNsxPZV",
+  "authTag": "tfY-v49ZyB6ZhGPwdLQzTg",
+  "ciphertext": "gvmFqlxBQofXO-tQXU3Tt80leKQZ9XiiXVanfAffxEKfVvLfvxDuB5cYwmRYEZ8CbKIwzm_vTIiGg2BmGVgvRN7jNAN0UzSCzvNzIQTp8BBz6v4WZIWFuktJ38gARgqKVR8-vS8Pcgyztqt1N9lHQ2EtIpqDIia-sU2ifERIUOA4L4_H6D9SntNtnA8AOeHUg9icmOL09AEa3LyuCKSicZZcX58qRdJuX3zh1WmybJjUTOeRhjQBEUCD2tlOlKm5q2YpeYIMktC7OdSvHIr3-loZ5SJNJjQhjCYeTTdCuPjaKeCt1paEJSwGhbpYOPjjqSNBIjOgDFbhHHrvPhPv6WtoaX8CWy5-wZSXKlqPz4Um5pnCZJVKrxUAeE6jxFjc_SkHZbnfUm13YQysL18j0FFO-uT3wn-MjsNRFfUqjGyuQGy1BzJ3dz-PjOEBQa5kntzktlf7brevgCDct0LsuHBvXk5iinpcJ9ECMEquk1kJ20aEOAEctdUYlys4hqMmVglR76I25QMKw9V-wVdxL3h4BVZ8Ui2J2-dJgbygqHktjpucvkUnaqtqgnyxQZii9zRZAQrRPu0bz2sGfp1ajba3BksY3ertbmvbKNHlYzOdg-G4sKnpLTmo6x1mddMgc4-249y9-fFxnv1AV2DPVFz_zIl5kJwfz7zYrFT8mrQT8-DVNbg2WJ-lhpK9ZE0duSMB5j0tNrAiuLyuJK46wqd4RpBTtZYLulSkJ4vswhpRguitfIdaWuspRqCUeHzFZnIvYVvXQ8yhVo0NzA",
+  "encryptedAt": "2026-12-11T05:15:29.442Z"
+}
